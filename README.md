@@ -29,7 +29,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    5.	Click again to place the rectangle.
    6.	Click Finish Sketch after completing.
 
-	  <img width="1157" height="646" alt="2 1 1" src="https://github.com/user-attachments/assets/86366703-e34e-4a13-bcd6-d1f4c86a278e" />
+<img width="1157" height="646" alt="2 1 1" src="https://github.com/user-attachments/assets/86366703-e34e-4a13-bcd6-d1f4c86a278e" />
 
 
  ### STEP-4: Extrude Rectangle in XZ Plane
@@ -52,7 +52,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    5.	Click again to place the circle.
    6.	Click Finish Sketch after completing.
 
-	  <img width="1025" height="662" alt="2 1 3" src="https://github.com/user-attachments/assets/3a580be4-5b95-4f87-8c4b-6550d5909213" />
+<img width="1025" height="662" alt="2 1 3" src="https://github.com/user-attachments/assets/3a580be4-5b95-4f87-8c4b-6550d5909213" />
 
 
  ### STEP-8:  Extrude CIRCLE 
@@ -72,10 +72,10 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
    
  ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
+1.Select Line command.
+2. Draw the projections in the diagram 
+3. Click Finish Sketch.
+4. extrude the sketch.
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
