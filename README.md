@@ -29,6 +29,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    5.	Click again to place the rectangle.
    6.	Click Finish Sketch after completing.
 
+	  <img width="1157" height="646" alt="2 1 1" src="https://github.com/user-attachments/assets/86366703-e34e-4a13-bcd6-d1f4c86a278e" />
+
+
  ### STEP-4: Extrude Rectangle in XZ Plane
    1.	Select Extrude.
    2.	Select the Rectangle sketch.
@@ -40,6 +43,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    Select Sketch > Create Sketch.
  ### STEP-6: Select the Sketch Plane
    Select the FRON SURFACE of rectangular block 
+   
  ### STEP-7: Create a CIRCLE 
    1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
    2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
@@ -47,6 +51,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    4.	Type the Tab button and enter the value DIA 100mm .
    5.	Click again to place the circle.
    6.	Click Finish Sketch after completing.
+
+	  <img width="1025" height="662" alt="2 1 3" src="https://github.com/user-attachments/assets/3a580be4-5b95-4f87-8c4b-6550d5909213" />
+
 
  ### STEP-8:  Extrude CIRCLE 
    1.	Select Extrude.
@@ -60,6 +67,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
    
  ### STEP-10: Select the Sketch Plane
    Select the TOP SURFACE OF RECTANGLE.
+
+   <img width="1056" height="707" alt="2 1 2" src="https://github.com/user-attachments/assets/efcaf950-3b85-4f27-a659-7cd8c91e3d12" />
+
    
  ### STEP-11: Create a line
 	1.Select Line command.
@@ -71,6 +81,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
+<img width="1007" height="750" alt="2 1 op" src="https://github.com/user-attachments/assets/8a31b5ec-1d00-421d-af31-fca11d64d550" />
+
+<img width="1175" height="830" alt="image" src="https://github.com/user-attachments/assets/d610e2f6-57e2-4af3-9fb4-3de3162f8b47" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
